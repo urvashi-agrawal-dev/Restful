@@ -1,0 +1,32 @@
+const users=[
+    {
+        id:1,
+        name:'Alice',
+        age:25,
+        city:'delhi',
+        password:'alice123'
+    },
+    {
+        id:2,
+        name:'Bob',
+        age:30,
+        city:'mumbai',
+        password:'bob123'
+    },
+    {
+        id:3,
+        name:'Ale',
+        age:5,
+        city:'noida',
+        password:'ale123'
+    },
+    {
+        id:4,
+        name:'mena',
+        age:22,
+        city:'kolkata',
+        password:'mena123'
+    },
+]
+
+module.exports=users;
